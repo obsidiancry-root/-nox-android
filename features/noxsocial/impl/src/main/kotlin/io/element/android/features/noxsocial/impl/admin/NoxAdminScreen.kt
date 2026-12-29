@@ -56,7 +56,7 @@ import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.jsonPrimitive
 
 /**
- * Hidden admin panel, backed by nox-social /api/admin/*. The server enforces admin rights (404 otherwise)
+ * Hidden admin panel, backed by nox-social /api/admin/ endpoints. The server enforces admin rights (404 otherwise)
  * and writes every action to its audit log. It manages the SOCIAL layer only: it cannot read anyone's
  * private messages and does no tracking.
  */
