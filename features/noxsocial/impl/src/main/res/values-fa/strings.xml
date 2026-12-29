@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nox: strings for the social tabs (feed, reels, explore, profile, admin). -->
+<resources>
+    <string name="nox_feed_empty">فیدت ساکته. یکی رو دنبال کن یا اولین پست رو بذار.</string>
+    <string name="nox_reels_empty">هنوز ریلزی نیست.</string>
+    <string name="nox_explore_empty">این هفته چیزی برای اکسپلور نیست.</string>
+    <string name="nox_error_loading">به سرور Nox وصل نشد.</string>
+    <string name="nox_retry">دوباره</string>
+    <string name="nox_new_post">پست جدید</string>
+    <string name="nox_new_story">استوری جدید</string>
+    <string name="nox_pick_media">انتخاب عکس یا ویدیو</string>
+    <string name="nox_caption">کپشن</string>
+    <string name="nox_share">انتشار</string>
+    <string name="nox_uploading">در حال آپلود…</string>
+    <string name="nox_upload_failed">آپلود نشد: %1$s</string>
+    <string name="nox_cancel">لغو</string>
+    <string name="nox_close">بستن</string>
+    <string name="nox_likes">%1$d لایک</string>
+    <string name="nox_comments">%1$d کامنت</string>
+    <string name="nox_add_comment">یه کامنت بنویس…</string>
+    <string name="nox_send">ارسال</string>
+    <string name="nox_report">گزارش</string>
+    <string name="nox_report_reason">دلیل گزارش چیه؟</string>
+    <string name="nox_reported">گزارش فرستاده شد</string>
+    <string name="nox_followers">دنبال‌کننده</string>
+    <string name="nox_following">دنبال‌شونده</string>
+    <string name="nox_posts">پست</string>
+    <string name="nox_your_story">استوری تو</string>
+    <string name="nox_announcements">اطلاعیه‌ها</string>
+    <string name="nox_admin">مدیریت</string>
+    <string name="nox_admin_stats">آمار</string>
+    <string name="nox_admin_reports">گزارش‌ها</string>
+    <string name="nox_admin_users">کاربرها</string>
+    <string name="nox_admin_announce">اطلاعیه</string>
+    <string name="nox_admin_invites">دعوت‌ها</string>
+    <string name="nox_admin_ghost">حالت روح</string>
+    <string name="nox_admin_ghost_help">فقط آخرین بازدید و دیدن استوری‌های خودت رو مخفی می‌کنه. هیچ دسترسی‌ای به اطلاعات بقیه نمی‌ده.</string>
+    <string name="nox_admin_audit_note">هر کار ادمین، حتی فقط دیدن، توی لاگ ممیزی ثبت می‌شه.</string>
+    <string name="nox_admin_resolve">رسیدگی شد</string>
+    <string name="nox_admin_dismiss">رد</string>
+    <string name="nox_admin_ban">بن</string>
+    <string name="nox_admin_unban">آن‌بن</string>
+    <string name="nox_admin_search">جستجوی کاربر</string>
+    <string name="nox_admin_title">عنوان</string>
+    <string name="nox_admin_body">متن</string>
+    <string name="nox_admin_publish">انتشار برای همه</string>
+    <string name="nox_admin_published">اطلاعیه منتشر شد</string>
+    <string name="nox_admin_create_invite">ساخت دعوت یه‌بارمصرف (۷ روز)</string>
+    <string name="nox_admin_revoke">باطل کردن</string>
+    <string name="nox_admin_no_reports">گزارش بازی نیست.</string>
+    <string name="nox_admin_invites_unavailable">برای دعوت‌ها باید NOX_TUWUNEL_ADMIN_TOKEN روی سرور تنظیم بشه.</string>
+    <string name="nox_done">انجام شد</string>
+    <string name="nox_video">ویدیو</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nox: bottom bar tabs. -->
+<resources>
+    <string name="nox_tab_feed">Feed</string>
+    <string name="nox_tab_reels">Reels</string>
+    <string name="nox_tab_explore">Explore</string>
+    <string name="nox_tab_profile">Profile</string>
+</resources>

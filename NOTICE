@@ -1,0 +1,33 @@
+Nox for Android
+===============
+
+Nox is a MODIFIED FORK of Element X Android
+(https://github.com/element-hq/element-x-android), based on upstream release tag v26.12.3.
+
+Upstream copyright:
+  Copyright (c) 2025 Element Creations Ltd.
+  Copyright 2022-2025 New Vector Ltd.
+Upstream is dual-licensed AGPL-3.0-only OR LicenseRef-Element-Commercial. Nox uses it
+under the GNU Affero General Public License v3.0 only (see LICENSE). The commercial
+license (LICENSE-COMMERCIAL) does not apply to Nox and is kept only because it is part of
+the upstream tree.
+
+Nox modifications (2026, Nox contributors) are licensed AGPL-3.0-only. They include:
+  - rebranding (app name "Nox", applicationId me.nox.app, launcher icon), analytics removed
+    from the build, Element links disabled, default homeserver set to the Nox server;
+  - a dark-only gothic theme and the bundled Vazirmatn font;
+  - the features/noxsocial module (feed, stories, reels, explore, profile, hidden admin panel)
+    talking to the nox-social API, and the extra tabs in the home screen.
+Modified upstream files carry their original headers; changed spots are marked "Nox".
+
+"Element", "Element X" and related marks are trademarks of their owners. Nox is not
+affiliated with or endorsed by Element / New Vector Ltd. and does not use their marks
+for branding.
+
+AGPL-3.0 obligation: anyone who receives a Nox APK (or uses it over a network) must be
+able to get the complete corresponding source code of that exact build.
+
+Third-party assets added by Nox:
+  - Vazirmatn font v33.003, (c) Saber Rastikerdar and contributors,
+    SIL Open Font License 1.1 — see third_party_licenses/Vazirmatn-OFL.txt
+    (files: libraries/compound/src/main/res/font/vazirmatn_*.ttf).

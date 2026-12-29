@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nox launcher mark: crescent + candle. Bone #E8E0D0, amber flame #E0A040. Nox contributors, AGPL-3.0-only. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFE8E0D0" android:pathData="M50.96,34.02 A20,20 0 1,0 67.47,63.74 A17,17 0 0,1 50.96,34.02 Z" />
+    <path android:fillColor="#FFE8E0D0" android:pathData="M72,52 h5 v26 h-5 Z" />
+    <path android:fillColor="#FFE8E0D0" android:pathData="M69,78 h11 v2 h-11 Z" />
+    <path android:fillColor="#FFE8E0D0" android:pathData="M74.1,48.5 h0.8 v3.5 h-0.8 Z" />
+    <path android:fillColor="#FFE0A040" android:pathData="M74.5,39 C77,43 77.5,46 74.5,49 C71.5,46 72,43 74.5,39 Z" />
+</vector>

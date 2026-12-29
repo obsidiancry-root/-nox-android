@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nox: strings for the social tabs (feed, reels, explore, profile, admin). -->
+<resources>
+    <string name="nox_feed_empty">Your feed is quiet. Follow someone or share the first post.</string>
+    <string name="nox_reels_empty">No reels yet.</string>
+    <string name="nox_explore_empty">Nothing to explore this week.</string>
+    <string name="nox_error_loading">Could not reach the Nox server.</string>
+    <string name="nox_retry">Retry</string>
+    <string name="nox_new_post">New post</string>
+    <string name="nox_new_story">New story</string>
+    <string name="nox_pick_media">Pick a photo or video</string>
+    <string name="nox_caption">Caption</string>
+    <string name="nox_share">Share</string>
+    <string name="nox_uploading">Uploading…</string>
+    <string name="nox_upload_failed">Upload failed: %1$s</string>
+    <string name="nox_cancel">Cancel</string>
+    <string name="nox_close">Close</string>
+    <string name="nox_likes">%1$d likes</string>
+    <string name="nox_comments">%1$d comments</string>
+    <string name="nox_add_comment">Add a comment…</string>
+    <string name="nox_send">Send</string>
+    <string name="nox_report">Report</string>
+    <string name="nox_report_reason">Why are you reporting this?</string>
+    <string name="nox_reported">Report sent</string>
+    <string name="nox_followers">Followers</string>
+    <string name="nox_following">Following</string>
+    <string name="nox_posts">Posts</string>
+    <string name="nox_your_story">Your story</string>
+    <string name="nox_announcements">Announcements</string>
+    <string name="nox_admin">Admin</string>
+    <string name="nox_admin_stats">Stats</string>
+    <string name="nox_admin_reports">Reports</string>
+    <string name="nox_admin_users">Users</string>
+    <string name="nox_admin_announce">Announce</string>
+    <string name="nox_admin_invites">Invites</string>
+    <string name="nox_admin_ghost">Ghost mode</string>
+    <string name="nox_admin_ghost_help">Hides only YOUR last-seen and your story views. It gives no access to anyone else\'s data.</string>
+    <string name="nox_admin_audit_note">Every admin action, including viewing, is recorded in the audit log.</string>
+    <string name="nox_admin_resolve">Resolve</string>
+    <string name="nox_admin_dismiss">Dismiss</string>
+    <string name="nox_admin_ban">Ban</string>
+    <string name="nox_admin_unban">Unban</string>
+    <string name="nox_admin_search">Search users</string>
+    <string name="nox_admin_title">Title</string>
+    <string name="nox_admin_body">Message</string>
+    <string name="nox_admin_publish">Publish to everyone</string>
+    <string name="nox_admin_published">Announcement published</string>
+    <string name="nox_admin_create_invite">Create one-time invite (7 days)</string>
+    <string name="nox_admin_revoke">Revoke</string>
+    <string name="nox_admin_no_reports">No open reports.</string>
+    <string name="nox_admin_invites_unavailable">Invites need NOX_TUWUNEL_ADMIN_TOKEN on the server.</string>
+    <string name="nox_done">Done</string>
+    <string name="nox_video">Video</string>
+    <string name="nox_logo" translatable="false">Nox</string>
+</resources>
