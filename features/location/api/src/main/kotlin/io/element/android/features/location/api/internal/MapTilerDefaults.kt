@@ -15,7 +15,7 @@ import io.element.android.features.enterprise.api.remoteconfig.MapTilerConfig
  * to avoid sending an API key to a server it was not meant for.
  */
 internal object MapTilerDefaults {
-    const val BASE_URL = "https://192.168.1.102/maps"
+    const val BASE_URL = "https://192.168.1.150/maps"
     const val LIGHT_MAP_ID = "basic-v2"
     const val DARK_MAP_ID = "basic-v2-dark"
 }
