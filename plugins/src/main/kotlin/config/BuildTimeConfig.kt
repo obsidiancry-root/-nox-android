@@ -14,7 +14,7 @@ object BuildTimeConfig {
      * social API (/api) are served from this same base URL by the Caddy proxy.
      * Replace with the laptop's Tailscale MagicDNS name, e.g. https://nox-laptop.tail1234.ts.net
      */
-    const val NOX_DEFAULT_HOMESERVER = "https://YOUR-LAPTOP.tailnet.ts.net"
+    const val NOX_DEFAULT_HOMESERVER = "https://192.168.1.102"
 
     const val APPLICATION_ID = "me.nox.app"
     const val APPLICATION_NAME = "Nox"

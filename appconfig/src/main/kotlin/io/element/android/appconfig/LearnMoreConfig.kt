@@ -9,9 +9,9 @@
 package io.element.android.appconfig
 
 object LearnMoreConfig {
-    const val ENCRYPTION_URL: String = "https://YOUR-LAPTOP.tailnet.ts.net"
-    const val DEVICE_VERIFICATION_URL: String = "https://YOUR-LAPTOP.tailnet.ts.net"
-    const val SECURE_BACKUP_URL: String = "https://YOUR-LAPTOP.tailnet.ts.net"
-    const val IDENTITY_CHANGE_URL: String = "https://YOUR-LAPTOP.tailnet.ts.net"
-    const val HISTORY_VISIBLE_URL: String = "https://YOUR-LAPTOP.tailnet.ts.net"
+    const val ENCRYPTION_URL: String = "https://192.168.1.102"
+    const val DEVICE_VERIFICATION_URL: String = "https://192.168.1.102"
+    const val SECURE_BACKUP_URL: String = "https://192.168.1.102"
+    const val IDENTITY_CHANGE_URL: String = "https://192.168.1.102"
+    const val HISTORY_VISIBLE_URL: String = "https://192.168.1.102"
 }
