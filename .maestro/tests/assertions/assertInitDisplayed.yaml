@@ -1,5 +1,0 @@
-appId: ${MAESTRO_APP_ID}
----
-- extendedWaitUntil:
-    visible: "Welcome to the dark"
-    timeout: 30000

@@ -9,8 +9,7 @@ Upstream copyright:
   Copyright 2022-2025 New Vector Ltd.
 Upstream is dual-licensed AGPL-3.0-only OR LicenseRef-Element-Commercial. Nox uses it
 under the GNU Affero General Public License v3.0 only (see LICENSE). The commercial
-license (LICENSE-COMMERCIAL) does not apply to Nox and is kept only because it is part of
-the upstream tree.
+license does not apply to Nox and its file was removed from this repository.
 
 Nox modifications (2026, Nox contributors) are licensed AGPL-3.0-only. They include:
   - rebranding (app name "Nox", applicationId me.nox.app, launcher icon), analytics removed
