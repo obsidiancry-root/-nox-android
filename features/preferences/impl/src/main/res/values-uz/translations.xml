@@ -6,7 +6,7 @@
   <string name="full_screen_intent_banner_title_android">"Qoʻngʻiroq tajribangizni yaxshilang"</string>
   <string name="screen_advanced_settings_choose_distributor_dialog_title_android">"Bildirishnomalarni qanday qabul qilishni tanlang"</string>
   <string name="screen_advanced_settings_element_call_base_url">"Maxsus element qo‘ng‘iroqlar bazasi URL manzili"</string>
-  <string name="screen_advanced_settings_element_call_base_url_description">"Element qo\'ng\'irog\'iga maxsus asosiy url or\'natish"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Nox qo\'ng\'irog\'iga maxsus asosiy url or\'natish"</string>
   <string name="screen_advanced_settings_element_call_base_url_validation_error">"URL noto‘g‘ri, iltimos, protokol (http/https) va to‘g‘ri manzilni kiritganingizga ishonch hosil qiling."</string>
   <string name="screen_advanced_settings_hide_invite_avatars_toggle_title">"Xonaga taklif so‘rovlarida avatarlarni berkitish"</string>
   <string name="screen_advanced_settings_labs">"Laboratoriyalar"</string>
@@ -84,8 +84,8 @@ Davom ettirsangiz, baʼzi sozlamalaringiz oʻzgarishi mumkin."</string>
   <string name="screen_notification_settings_sound_custom_fallback">"Maxsus"</string>
   <string name="screen_notification_settings_sound_custom_sound_button_title">"Maxsus ovoz…"</string>
   <string name="screen_notification_settings_sound_delete_sound_error_title">"Faylni oʻchirishda xatolik yuz berdi"</string>
-  <string name="screen_notification_settings_sound_element_default">"Element standarti"</string>
-  <string name="screen_notification_settings_sound_element_fade">"Elementlarning yoʻqolishi"</string>
+  <string name="screen_notification_settings_sound_element_default">"Nox standarti"</string>
+  <string name="screen_notification_settings_sound_element_fade">"Noxlarning yoʻqolishi"</string>
   <string name="screen_notification_settings_sound_import_sound_error_title">"Faylni import qilishda xatolik yuz berdi"</string>
   <string name="screen_notification_settings_sound_preview_sound_error_title">"Ogohlantirish ovozini oldindan koʻrishda muammo"</string>
   <string name="screen_notification_settings_sound_section_title">"Ovoz"</string>

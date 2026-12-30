@@ -5,8 +5,8 @@
   <string name="full_screen_intent_banner_message_android">"To ensure you never miss an important call, please change your settings to allow full-screen notifications when your phone is locked."</string>
   <string name="full_screen_intent_banner_title_android">"Enhance your call experience"</string>
   <string name="screen_advanced_settings_choose_distributor_dialog_title_android">"Choose how to receive notifications"</string>
-  <string name="screen_advanced_settings_element_call_base_url">"Custom Element Call base URL"</string>
-  <string name="screen_advanced_settings_element_call_base_url_description">"Set a custom base URL for Element Call."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"Custom Nox Call base URL"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Set a custom base URL for Nox Call."</string>
   <string name="screen_advanced_settings_element_call_base_url_validation_error">"Invalid URL, please make sure you include the protocol (http/https) and the correct address."</string>
   <string name="screen_advanced_settings_hide_invite_avatars_toggle_title">"Hide avatars in room invite requests"</string>
   <string name="screen_advanced_settings_labs">"Labs"</string>
@@ -51,7 +51,7 @@
   <string name="screen_labs_enable_gallery_description">"Send multiple images or videos in one go. Stable on mobile, but not yet supported by web."</string>
   <string name="screen_labs_enable_knocking">"Ask to join"</string>
   <string name="screen_labs_enable_knocking_description">"Users can request access to a room that is not open for anyone to join. Stable on mobile, web implementation exists but is experimental."</string>
-  <string name="screen_labs_enable_native_calls">"Enable native Element Call"</string>
+  <string name="screen_labs_enable_native_calls">"Enable native Nox Call"</string>
   <string name="screen_labs_enable_native_calls_description_android">"Get the latest calling features and an updated interface developed specifically for Android."</string>
   <string name="screen_labs_enable_threads">"Enable thread replies"</string>
   <string name="screen_labs_enable_threads_description">"The app will restart to apply this change."</string>

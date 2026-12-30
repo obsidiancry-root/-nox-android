@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
   <string name="screen_advanced_settings_choose_distributor_dialog_title_android">"აირჩიეთ, თუ როგორ გსურთ შეტყობინებების მიღება"</string>
-  <string name="screen_advanced_settings_element_call_base_url">"მორგებული Element-ის ზარის საბაზისო URL"</string>
-  <string name="screen_advanced_settings_element_call_base_url_description">"დააყენეთ საბაზისო URL Element-ის ზარებისათვის."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"მორგებული Nox-ის ზარის საბაზისო URL"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"დააყენეთ საბაზისო URL Nox-ის ზარებისათვის."</string>
   <string name="screen_advanced_settings_element_call_base_url_validation_error">"არასწორი URL, გთხოვთ, დარწმუნდეთ, რომ შეიტანეთ პროტოკოლი (http/https) და სწორი მისამართი."</string>
   <string name="screen_advanced_settings_share_presence">"მყოფობის გაზიარება"</string>
   <string name="screen_advanced_settings_share_presence_description">"გამორთვის შემთხვევაში თქვენ ვერ მიიღებთ და ვერ გაგზავნით წაკითხვის ან წერის შეტყობინებებს."</string>

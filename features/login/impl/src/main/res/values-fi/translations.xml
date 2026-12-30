@@ -6,8 +6,8 @@
   <string name="screen_account_provider_signin_title">"Olet kirjautumassa sisään %s-palvelimelle"</string>
   <string name="screen_change_account_provider_subtitle">"Käytä toista palveluntarjoajaa, kuten omaa yksityistä palvelintasi tai työpaikkaasi."</string>
   <string name="screen_change_server_error_element_pro_required_action_android">"Google Play"</string>
-  <string name="screen_change_server_error_element_pro_required_message">"Element Pro -sovellus on pakollinen %1$s -palvelimella. Lataa se sovelluskaupasta."</string>
-  <string name="screen_change_server_error_element_pro_required_title">"Element Pro vaaditaan"</string>
+  <string name="screen_change_server_error_element_pro_required_message">"Nox Pro -sovellus on pakollinen %1$s -palvelimella. Lataa se sovelluskaupasta."</string>
+  <string name="screen_change_server_error_element_pro_required_title">"Nox Pro vaaditaan"</string>
   <string name="screen_change_server_error_invalid_homeserver">"Palveluntarjoajaan ei saatu yhteyttä. Varmista, että olet syöttänyt osoitteen oikein. Jos osoite on oikein, ota yhteyttä palveluntarjoajasi ylläpitäjään."</string>
   <string name="screen_change_server_error_invalid_well_known">"Palvelin ei ole saatavilla .well-known tiedostossa olevan ongelman vuoksi:
 %1$s"</string>
@@ -35,8 +35,8 @@
   <string name="screen_login_form_header">"Anna tietosi"</string>
   <string name="screen_login_subtitle">"Matrix on avoin verkko turvallista, hajautettua viestintää varten."</string>
   <string name="screen_login_title_with_homeserver">"Kirjaudu sisään %1$s -palvelimelle"</string>
-  <string name="screen_missing_key_backup_open_element_classic">"Avaa Element Classic"</string>
-  <string name="screen_missing_key_backup_step_1">"Avaa Element Classic laitteellasi"</string>
+  <string name="screen_missing_key_backup_open_element_classic">"Avaa Nox Classic"</string>
+  <string name="screen_missing_key_backup_step_1">"Avaa Nox Classic laitteellasi"</string>
   <string name="screen_missing_key_backup_step_2_android">"Mene kohtaan Asetukset &gt; Tietoturva ja yksityisyys"</string>
   <string name="screen_missing_key_backup_step_3_android">"Osiossa \"Salausavainten hallinta\", paina \"Salattujen viestien palautus\"."</string>
   <string name="screen_missing_key_backup_step_4">"Noudata ohjeita"</string>
@@ -51,8 +51,8 @@
   <string name="screen_onboarding_sign_in_with_qr_code">"Kirjaudu sisään QR-koodilla"</string>
   <string name="screen_onboarding_sign_up">"Luo tili"</string>
   <string name="screen_onboarding_welcome_back">"Tervetuloa takaisin"</string>
-  <string name="screen_onboarding_welcome_message">"Tervetuloa kaikkien aikojen nopeimpaan %1$s -sovellukseen. Ahdettu nopeudella ja yksinkertaisuudella."</string>
-  <string name="screen_onboarding_welcome_title">"Ole elementissäsi"</string>
+  <string name="screen_onboarding_welcome_message">"%1$s, your private messenger. Only for the people you invite."</string>
+  <string name="screen_onboarding_welcome_title">"Welcome to the dark"</string>
   <string name="screen_qr_code_login_connecting_subtitle">"Muodostetaan turvallista yhteyttä"</string>
   <string name="screen_qr_code_login_connection_note_secure_state_description">"Turvallista yhteyttä uuteen laitteeseen ei voitu muodostaa. Olemassa olevat laitteesi ovat edelleen turvassa, eikä sinun tarvitse huolehtia niistä."</string>
   <string name="screen_qr_code_login_connection_note_secure_state_list_header">"Mitä nyt?"</string>

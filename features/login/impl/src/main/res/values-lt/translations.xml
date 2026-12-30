@@ -3,8 +3,8 @@
   <string name="screen_account_provider_signin_title">"Ketinate prisijungti prie %s"</string>
   <string name="screen_change_account_provider_subtitle">"Naudokite kitą paskyros teikėją, pavyzdžiui, savo privatų serverį arba darbo paskyrą."</string>
   <string name="screen_change_server_error_element_pro_required_action_android">"„Google Play“"</string>
-  <string name="screen_change_server_error_element_pro_required_message">"„Element Pro“ programa privaloma teikėjoje %1$s. Atsisiųskite ją iš parduotuvės."</string>
-  <string name="screen_change_server_error_element_pro_required_title">"„Element Pro“ privaloma"</string>
+  <string name="screen_change_server_error_element_pro_required_message">"„Nox Pro“ programa privaloma teikėjoje %1$s. Atsisiųskite ją iš parduotuvės."</string>
+  <string name="screen_change_server_error_element_pro_required_title">"„Nox Pro“ privaloma"</string>
   <string name="screen_change_server_error_invalid_homeserver">"Nepavyko pasiekti šio pagrindinio serverio. Patikrinkite, ar teisingai įvedėte serverio URL. Jei URL yra teisingas, susisiekite su serverio administratoriumi dėl tolimesnės pagalbos."</string>
   <string name="screen_change_server_error_invalid_well_known">"Serveris nepasiekiamas dėl problemos .labai-zinomame faile:
 %1$s"</string>
@@ -29,7 +29,7 @@
   <string name="screen_onboarding_sign_in_with_qr_code">"Prisijungti su QR kodu"</string>
   <string name="screen_onboarding_sign_up">"Kurti paskyrą"</string>
   <string name="screen_onboarding_welcome_back">"Sveiki sugrįžę"</string>
-  <string name="screen_onboarding_welcome_message">"Sveiki atvykę į sparčiausią „%1$s“ kada nors. Pagerintas spartai ir paprastumui."</string>
-  <string name="screen_onboarding_welcome_title">"Būkite savo stichijoje"</string>
+  <string name="screen_onboarding_welcome_message">"%1$s, your private messenger. Only for the people you invite."</string>
+  <string name="screen_onboarding_welcome_title">"Welcome to the dark"</string>
   <string name="screen_server_confirmation_message_login_matrix_dot_org">"Matrix yra atviras tinklas, skirtas saugiam, decentralizuotam bendravimui."</string>
 </resources>

@@ -5,8 +5,8 @@
   <string name="screen_account_provider_signin_title">"Bạn sắp đăng nhập vào %s"</string>
   <string name="screen_change_account_provider_subtitle">"Sử dụng nhà cung cấp tài khoản khác, ví dụ như máy chủ riêng của bạn hoặc tài khoản công việc."</string>
   <string name="screen_change_server_error_element_pro_required_action_android">"Google Play"</string>
-  <string name="screen_change_server_error_element_pro_required_message">"Ứng dụng Element Pro là bắt buộc trên %1$s. Vui lòng tải xuống từ cửa hàng."</string>
-  <string name="screen_change_server_error_element_pro_required_title">"Element Pro là bắt buộc"</string>
+  <string name="screen_change_server_error_element_pro_required_message">"Ứng dụng Nox Pro là bắt buộc trên %1$s. Vui lòng tải xuống từ cửa hàng."</string>
+  <string name="screen_change_server_error_element_pro_required_title">"Nox Pro là bắt buộc"</string>
   <string name="screen_change_server_error_invalid_homeserver">"Chúng tớ không thể kết nối với homeserver này. Vui lòng kiểm tra xem cậu đã nhập URL homeserver chính xác chưa. Nếu URL chính xác, hãy liên hệ với quản trị viên homeserver để được hỗ trợ thêm."</string>
   <string name="screen_change_server_error_invalid_well_known">"Máy chủ không khả dụng do sự cố trong tệp .well-known:
 %1$s"</string>
@@ -29,8 +29,8 @@
   <string name="screen_onboarding_sign_in_to">"Đăng nhập vào %1$s"</string>
   <string name="screen_onboarding_sign_in_with_qr_code">"Đăng nhập bằng mã QR"</string>
   <string name="screen_onboarding_sign_up">"Tạo tài khoản"</string>
-  <string name="screen_onboarding_welcome_message">"Chào mừng đến với %1$s nhanh nhất từ trước đến nay. Tối ưu cho tốc độ và sự đơn giản."</string>
-  <string name="screen_onboarding_welcome_title">"Hãy ở trong thế mạnh (element) của mình"</string>
+  <string name="screen_onboarding_welcome_message">"%1$s, your private messenger. Only for the people you invite."</string>
+  <string name="screen_onboarding_welcome_title">"Welcome to the dark"</string>
   <string name="screen_qr_code_login_invalid_scan_state_retry_button">"Thử lại"</string>
   <string name="screen_server_confirmation_message_login_matrix_dot_org">"Matrix là một mạng mở cho việc liên lạc an toàn và phi tập trung."</string>
 </resources>

@@ -6,8 +6,8 @@
   <string name="screen_account_provider_signin_title">"Du bist dabei, dich bei %s anzumelden"</string>
   <string name="screen_change_account_provider_subtitle">"Verwende einen anderen Kontoanbieter, z. B. deinen eigenen privaten Server oder ein Geschäftskonto."</string>
   <string name="screen_change_server_error_element_pro_required_action_android">"Google Play"</string>
-  <string name="screen_change_server_error_element_pro_required_message">"Auf %1$s ist die Element Pro App erforderlich. Bitte lade diese aus dem Store."</string>
-  <string name="screen_change_server_error_element_pro_required_title">"Element Pro erforderlich"</string>
+  <string name="screen_change_server_error_element_pro_required_message">"Auf %1$s ist die Nox Pro App erforderlich. Bitte lade diese aus dem Store."</string>
+  <string name="screen_change_server_error_element_pro_required_title">"Nox Pro erforderlich"</string>
   <string name="screen_change_server_error_invalid_homeserver">"Wir konnten diesen Kontoanbieter nicht erreichen. Bitte überprüfe, ob du die Homeserver-URL korrekt eingegeben hast. Wenn die URL korrekt ist, wende dich an deinen Kontoanbieter, um weitere Hilfe zu erhalten."</string>
   <string name="screen_change_server_error_invalid_well_known">"Der Server ist aufgrund eines Problems in der Datei .well-known nicht verfügbar:
 %1$s"</string>
@@ -35,8 +35,8 @@
   <string name="screen_login_form_header">"Gib deine Daten ein"</string>
   <string name="screen_login_subtitle">"Matrix ist ein offenes Netzwerk für eine sichere, dezentrale Kommunikation."</string>
   <string name="screen_login_title_with_homeserver">"Anmelden bei %1$s"</string>
-  <string name="screen_missing_key_backup_open_element_classic">"Element Classic öffnen"</string>
-  <string name="screen_missing_key_backup_step_1">"Öffne Element Classic auf deinem Gerät"</string>
+  <string name="screen_missing_key_backup_open_element_classic">"Nox Classic öffnen"</string>
+  <string name="screen_missing_key_backup_step_1">"Öffne Nox Classic auf deinem Gerät"</string>
   <string name="screen_missing_key_backup_step_2_android">"Geh zu Einstellungen &gt; Sicherheit &amp; Datenschutz"</string>
   <string name="screen_missing_key_backup_step_3_android">"Wähle unter „Verwaltung der Verschlüsselungs-Schlüssel“ den Eintrag „Wiederherstellung verschlüsselter Nachrichten“"</string>
   <string name="screen_missing_key_backup_step_4">"Folge den Anweisungen, um deinen Schlüsselspeicher zu aktivieren"</string>
@@ -51,8 +51,8 @@
   <string name="screen_onboarding_sign_in_with_qr_code">"Mit QR-Code anmelden"</string>
   <string name="screen_onboarding_sign_up">"Konto erstellen"</string>
   <string name="screen_onboarding_welcome_back">"Willkommen zurück"</string>
-  <string name="screen_onboarding_welcome_message">"Willkommen beim schnellsten %1$s aller Zeiten. Optimiert für Geschwindigkeit und Einfachheit."</string>
-  <string name="screen_onboarding_welcome_title">"Sei in deinem Element"</string>
+  <string name="screen_onboarding_welcome_message">"%1$s, your private messenger. Only for the people you invite."</string>
+  <string name="screen_onboarding_welcome_title">"Welcome to the dark"</string>
   <string name="screen_qr_code_login_connecting_subtitle">"Sichere Verbindung wird aufgebaut"</string>
   <string name="screen_qr_code_login_connection_note_secure_state_description">"Eine sichere Verbindung zum neuen Gerät konnte nicht hergestellt werden. Deine vorhandenen Geräte sind weiterhin sicher und du musst dir keine Sorgen machen."</string>
   <string name="screen_qr_code_login_connection_note_secure_state_list_header">"Und jetzt?"</string>

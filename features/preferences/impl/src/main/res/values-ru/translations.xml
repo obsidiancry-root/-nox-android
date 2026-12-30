@@ -5,8 +5,8 @@
   <string name="full_screen_intent_banner_message_android">"Чтобы больше не пропускать важные звонки, разрешите приложению показывать полноэкранные уведомления на заблокированном экране телефона."</string>
   <string name="full_screen_intent_banner_title_android">"Улучшите качество звонков"</string>
   <string name="screen_advanced_settings_choose_distributor_dialog_title_android">"Выберите способ получения уведомлений"</string>
-  <string name="screen_advanced_settings_element_call_base_url">"URL сервера Element Call"</string>
-  <string name="screen_advanced_settings_element_call_base_url_description">"Укажите собственный сервер Element Call."</string>
+  <string name="screen_advanced_settings_element_call_base_url">"URL сервера Nox Call"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Укажите собственный сервер Nox Call."</string>
   <string name="screen_advanced_settings_element_call_base_url_validation_error">"Адрес указан неверно, удостоверьтесь, что вы указали протокол (http/https) и правильный адрес."</string>
   <string name="screen_advanced_settings_hide_invite_avatars_toggle_title">"Скрывать аватары в приглашениях"</string>
   <string name="screen_advanced_settings_labs">"Лаборатория"</string>
@@ -52,7 +52,7 @@
   <string name="screen_labs_enable_gallery_description">"Отправляйте несколько изображений или видео одновременно. Стабильная работа на мобильных устройствах, но пока не поддерживается в веб-версии."</string>
   <string name="screen_labs_enable_knocking">"Запрос на вступление"</string>
   <string name="screen_labs_enable_knocking_description">"Пользователи могут запросить доступ к комнате, которая не открыта для всех на вступление. Стабильно работает на мобильных устройствах, веб-версия существует, но находится в экспериментальной стадии."</string>
-  <string name="screen_labs_enable_native_calls">"Включи встроенный Element Call"</string>
+  <string name="screen_labs_enable_native_calls">"Включи встроенный Nox Call"</string>
   <string name="screen_labs_enable_native_calls_description_android">"Получите новейшие функции звонков и обновленный интерфейс, разработанный специально для Android."</string>
   <string name="screen_labs_enable_threads">"Включить ответы в обсуждениях"</string>
   <string name="screen_labs_enable_threads_description">"Приложение перезапустится, чтобы применить это изменение."</string>
@@ -96,8 +96,8 @@
   <string name="screen_notification_settings_sound_custom_fallback">"Пользовательский"</string>
   <string name="screen_notification_settings_sound_custom_sound_button_title">"Пользовательский звук…"</string>
   <string name="screen_notification_settings_sound_delete_sound_error_title">"Ошибка при удалении файла"</string>
-  <string name="screen_notification_settings_sound_element_default">"Element по умолчанию"</string>
-  <string name="screen_notification_settings_sound_element_fade">"Element Fade"</string>
+  <string name="screen_notification_settings_sound_element_default">"Nox по умолчанию"</string>
+  <string name="screen_notification_settings_sound_element_fade">"Nox Fade"</string>
   <string name="screen_notification_settings_sound_import_sound_error_title">"Ошибка импорта файла"</string>
   <string name="screen_notification_settings_sound_preview_sound_error_title">"Ошибка предварительного прослушиванием звука"</string>
   <string name="screen_notification_settings_sound_section_title">"Звук"</string>

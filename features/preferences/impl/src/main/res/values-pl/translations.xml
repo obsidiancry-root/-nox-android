@@ -5,8 +5,8 @@
   <string name="full_screen_intent_banner_message_android">"Upewnij się, że nie pominiesz żadnego połączenia. Zmień swoje ustawienia i zezwól na powiadomienia na blokadzie ekranu."</string>
   <string name="full_screen_intent_banner_title_android">"Popraw jakość swoich rozmów"</string>
   <string name="screen_advanced_settings_choose_distributor_dialog_title_android">"Wybierz sposób otrzymywania powiadomień"</string>
-  <string name="screen_advanced_settings_element_call_base_url">"Własny bazowy URL dla połączeń Element"</string>
-  <string name="screen_advanced_settings_element_call_base_url_description">"Ustaw własny bazowy URL dla połączeń Element"</string>
+  <string name="screen_advanced_settings_element_call_base_url">"Własny bazowy URL dla połączeń Nox"</string>
+  <string name="screen_advanced_settings_element_call_base_url_description">"Ustaw własny bazowy URL dla połączeń Nox"</string>
   <string name="screen_advanced_settings_element_call_base_url_validation_error">"Nieprawidłowy adres URL, upewnij się, że zawiera protokół (http/https) i poprawny adres."</string>
   <string name="screen_advanced_settings_hide_invite_avatars_toggle_title">"Ukryj awatary w prośbach o dołączenie do pokoju"</string>
   <string name="screen_advanced_settings_labs">"Laboratoria"</string>
@@ -52,7 +52,7 @@
   <string name="screen_labs_enable_gallery_description">"Wysyłaj wiele obrazów lub filmów jednocześnie. Funkcja jest stabilna na urządzeniach mobilnych, lecz nie jest dostępna w przeglądarce."</string>
   <string name="screen_labs_enable_knocking">"Poproś o dołączenie"</string>
   <string name="screen_labs_enable_knocking_description">"Użytkownicy mogą poprosić o dostęp do pokoju, który jest zamknięty dla wszystkich. Funkcja działa stabilnie na urządzeniach mobilnych, wersja internetowa istnieje, lecz jest eksperymentalna."</string>
-  <string name="screen_labs_enable_native_calls">"Włącz natywny Element Call"</string>
+  <string name="screen_labs_enable_native_calls">"Włącz natywny Nox Call"</string>
   <string name="screen_labs_enable_native_calls_description_android">"Uzyskaj najnowsze funkcje połączeń i zaktualizowany interfejs opracowany specjalnie dla systemu Android."</string>
   <string name="screen_labs_enable_threads">"Włącz odpowiedzi w wątkach"</string>
   <string name="screen_labs_enable_threads_description">"Aplikacja uruchomi się ponownie, aby zastosować tę zmianę."</string>
@@ -96,8 +96,8 @@ Niektóre ustawienia mogą ulec zmianie, jeśli kontynuujesz."</string>
   <string name="screen_notification_settings_sound_custom_fallback">"Własny"</string>
   <string name="screen_notification_settings_sound_custom_sound_button_title">"Własny dźwięk…"</string>
   <string name="screen_notification_settings_sound_delete_sound_error_title">"Błąd usuwania pliku"</string>
-  <string name="screen_notification_settings_sound_element_default">"Domyślny Element"</string>
-  <string name="screen_notification_settings_sound_element_fade">"Element Fade"</string>
+  <string name="screen_notification_settings_sound_element_default">"Domyślny Nox"</string>
+  <string name="screen_notification_settings_sound_element_fade">"Nox Fade"</string>
   <string name="screen_notification_settings_sound_import_sound_error_title">"Błąd importowania pliku"</string>
   <string name="screen_notification_settings_sound_preview_sound_error_title">"Wystąpił błąd podczas podglądania dźwięku powiadomień"</string>
   <string name="screen_notification_settings_sound_section_title">"Dźwięk"</string>

@@ -5,8 +5,8 @@
   <string name="screen_account_provider_signin_title">"دارید وارد %s می‌شوید"</string>
   <string name="screen_change_account_provider_subtitle">"استفاده از فراهم کنندهٔ حسابی دیگر چون کارساز خصوصی خوتان یا حسابی کاری."</string>
   <string name="screen_change_server_error_element_pro_required_action_android">"پلی گپگل"</string>
-  <string name="screen_change_server_error_element_pro_required_message">"برنامه Element Pro برای %1$s مورد نیاز است. لطفاً آن را از فروشگاه دانلود کنید."</string>
-  <string name="screen_change_server_error_element_pro_required_title">"المنت پرو مورد نیاز است"</string>
+  <string name="screen_change_server_error_element_pro_required_message">"برنامه Nox Pro برای %1$s مورد نیاز است. لطفاً آن را از فروشگاه دانلود کنید."</string>
+  <string name="screen_change_server_error_element_pro_required_title">"Nox پرو مورد نیاز است"</string>
   <string name="screen_change_server_error_invalid_homeserver">"ما نتوانستیم به این کارساز خانگی برسیم. لطفاً بررسی کنید که URL کارساز اصلی را به درستی وارد کرده اید. اگر URL صحیح است، برای کمک بیشتر با مدیر کارساز خانگی خود تماس بگیرید."</string>
   <string name="screen_change_server_error_invalid_well_known">"سرور به دلیل مشکلی در فایل .well-known در دسترس نیست: %1$s"</string>
   <string name="screen_change_server_error_no_sliding_sync_message">"ارائه دهنده حساب انتخاب شده از همگام سازی کشویی پشتیبانی نمی کند. برای استفاده از %1$s، ارتقاء سرور لازم است."</string>
@@ -25,8 +25,8 @@
   <string name="screen_login_form_header">"جزییاتتان را وارد کنید"</string>
   <string name="screen_login_subtitle">"ماتریکس شبکه‌ای بار برای ارتباطات نامتمرکز و امن است."</string>
   <string name="screen_login_title_with_homeserver">"ورود به %1$s"</string>
-  <string name="screen_missing_key_backup_open_element_classic">"باز کردن Element کلاسیک"</string>
-  <string name="screen_missing_key_backup_step_1">"Element Classic را روی دستگاه خود باز کنید"</string>
+  <string name="screen_missing_key_backup_open_element_classic">"باز کردن Nox کلاسیک"</string>
+  <string name="screen_missing_key_backup_step_1">"Nox Classic را روی دستگاه خود باز کنید"</string>
   <string name="screen_missing_key_backup_step_2_android">"به تنظیمات &gt; امنیت و حریم خصوصی بروید"</string>
   <string name="screen_missing_key_backup_step_3_android">"در مدیریت کلیدهای رمزنگاری، بازیابی پیام‌های رمزگذاری‌شده را انتخاب کنید."</string>
   <string name="screen_missing_key_backup_step_4">"برای فعال کردن فضای ذخیره‌سازی کلید، دستورالعمل‌ها را دنبال کنید"</string>
@@ -39,8 +39,8 @@
   <string name="screen_onboarding_sign_in_with_qr_code">"ورود با کد QR"</string>
   <string name="screen_onboarding_sign_up">"ایجاد حساب"</string>
   <string name="screen_onboarding_welcome_back">"خوش برگشتید"</string>
-  <string name="screen_onboarding_welcome_message">"به سریع‌ترین %1$s خوش آمدید. بازطرّاحی شده برای سرعت و سادگی."</string>
-  <string name="screen_onboarding_welcome_title">"در المنتتان باشید"</string>
+  <string name="screen_onboarding_welcome_message">"%1$s، پیام‌رسان خصوصی تو. فقط برای کسایی که دعوتشون کنی."</string>
+  <string name="screen_onboarding_welcome_title">"به تاریکی خوش اومدی"</string>
   <string name="screen_qr_code_login_connecting_subtitle">"برقرار کدن اتّصالی امن"</string>
   <string name="screen_qr_code_login_connection_note_secure_state_description">"نتوانست اتّصالی امن به افزارهٔ جدید بسازد. افزاره‌های موجودتان هنوز امنند و نیازی نیست نگرانشان باشید."</string>
   <string name="screen_qr_code_login_connection_note_secure_state_list_header">"اکنون چه؟"</string>

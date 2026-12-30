@@ -5,8 +5,8 @@
   <string name="screen_account_provider_signin_title">"Rydych ar fin mewngofnodi i %s"</string>
   <string name="screen_change_account_provider_subtitle">"Defnyddiwch ddarparwr cyfrif gwahanol, fel eich gweinydd preifat eich hun neu gyfrif gwaith."</string>
   <string name="screen_change_server_error_element_pro_required_action_android">"Google Play"</string>
-  <string name="screen_change_server_error_element_pro_required_message">"Mae angen yr ap Element Pro ar %1$s. Llwythwch ef o\'r siop."</string>
-  <string name="screen_change_server_error_element_pro_required_title">"Mae angen Element Pro"</string>
+  <string name="screen_change_server_error_element_pro_required_message">"Mae angen yr ap Nox Pro ar %1$s. Llwythwch ef o\'r siop."</string>
+  <string name="screen_change_server_error_element_pro_required_title">"Mae angen Nox Pro"</string>
   <string name="screen_change_server_error_invalid_homeserver">"Doedd dim modd i ni gyrraedd y gweinydd cartref hwn. Gwiriwch eich bod wedi rhoi URL y gweinydd cartref yn gywir. Os yw\'r URL yn gywir, cysylltwch â gweinyddwr eich gweinydd cartref am ragor o help."</string>
   <string name="screen_change_server_error_invalid_well_known">"Dyw cydweddu llithrig ddim ar gael oherwydd problem yn y ffeil .well-known:
 %1$s"</string>
@@ -31,8 +31,8 @@
   <string name="screen_onboarding_sign_in_to">"Mewngofnodi i %1$s"</string>
   <string name="screen_onboarding_sign_in_with_qr_code">"Mewngofnodwch gyda chod QR"</string>
   <string name="screen_onboarding_sign_up">"Creu cyfrif"</string>
-  <string name="screen_onboarding_welcome_message">"Croeso i\'r %1$s cyflymaf erioed. Yn nodedig am gyflymder a symlrwydd."</string>
-  <string name="screen_onboarding_welcome_title">"Byddwch yn eich elfen"</string>
+  <string name="screen_onboarding_welcome_message">"%1$s, your private messenger. Only for the people you invite."</string>
+  <string name="screen_onboarding_welcome_title">"Welcome to the dark"</string>
   <string name="screen_qr_code_login_connecting_subtitle">"Yn creu cysylltiad diogel"</string>
   <string name="screen_qr_code_login_connection_note_secure_state_description">"Nid oedd modd gwneud cysylltiad diogel â\'r ddyfais newydd. Mae eich dyfeisiau presennol yn dal yn ddiogel a does dim angen i chi boeni amdanyn nhw."</string>
   <string name="screen_qr_code_login_connection_note_secure_state_list_header">"Beth nawr?"</string>
